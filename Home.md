@@ -1,0 +1,1 @@
+To jest projekt bezpiecznego czatu z implementacją Diffie-Hellman
