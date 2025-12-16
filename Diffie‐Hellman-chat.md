@@ -1,2 +1,0 @@
-Welcome to the Secure Chat Project. This repository hosts a complete implementation of an encrypted messaging system based on the Diffie-Hellman (DH) key exchange protocol.
-The goal of this project is to demonstrate how secure communication channels can be established over insecure networks. Unlike standard chat applications that rely on pre-existing libraries for security, this project implements the cryptographic primitives from scratch using high-performance arithmetic.
